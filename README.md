@@ -29,4 +29,4 @@ Both are available at [footballclubmarketer.com](https://footballclubmarketer.co
 
 ## License
 
-Free to use inside your own club. Please do not resell or republish these skills.
+The skills in this repository are licensed under the [PolyForm Internal Use License 1.0.0](LICENSE.md). You may use and adapt them for the internal work of your club or company. You may not redistribute, republish or sell them.
